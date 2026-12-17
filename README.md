@@ -9,7 +9,7 @@ El proyecto cuenta con 3 bases de datos iniciales :"plans" cuenta con informacio
 
  ##como abrir el notebook en google colab
  Haz clic en el siguiente boton:
-[![https://colab.research.google.com/drive/1L6kJpig0smT6yYufAmq8xsXu1PT9rHve?usp=sharing]](URL_DEL_NOTEBOOK_EN_GITHUB)
+[![https://colab.research.google.com/drive/1L6kJpig0smT6yYufAmq8xsXu1PT9rHve?usp=sharing]]
 
 o:
 1. Abre el archivo 'ipynb' en GitHub
